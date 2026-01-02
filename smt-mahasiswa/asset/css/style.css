@@ -1,0 +1,63 @@
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Arial}
+body{margin:0;background:#f5f7fb;color:#111;transition:.25s}
+
+/* TOP BAR */
+.topbar{
+    background:#0f172a;color:white;
+    padding:16px 22px;
+    display:flex;justify-content:space-between;align-items:center
+}
+.topbar h1{margin:0;font-size:18px}
+.actions{display:flex;align-items:center;gap:10px}
+.actions button{
+    border:0;background:#1e40af;color:white;
+    padding:6px 10px;border-radius:10px;cursor:pointer
+}
+.actions button:hover{background:#1d4ed8}
+
+/* LAYOUT */
+.layout{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 64px)}
+.sidebar{
+    background:#111827;color:#cbd5e1;padding:18px;
+    transition:.25s;overflow:hidden
+}
+.sidebar-head{display:flex;justify-content:space-between;align-items:center}
+.sidebar h3{font-size:13px;letter-spacing:.05em;color:#9ca3af}
+.sidebar button{
+    border:0;background:#1f2937;color:#e5e7eb;padding:4px 8px;border-radius:8px;
+}
+.nav-link{
+    display:block;padding:10px;border-radius:10px;margin-top:6px;
+    color:#e5e7eb;text-decoration:none;font-size:14px
+}
+.nav-link:hover{background:#1f2937}
+
+/* MAIN */
+main{padding:24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{
+    background:white;border-radius:16px;padding:16px;
+    box-shadow:0 10px 18px rgba(0,0,0,.05);
+    transition:.18s
+}
+.card:hover{transform:translateY(-2px);box-shadow:0 16px 26px rgba(0,0,0,.08)}
+.card h4{margin:0 0 8px}
+.card p{color:#64748b;font-size:13px;margin:0 0 10px}
+.card a{
+    background:#2563eb;color:white;text-decoration:none;
+    padding:7px 12px;border-radius:10px;font-size:13px
+}
+.card a:hover{background:#1d4ed8}
+
+footer{text-align:center;padding:12px;color:#6b7280;font-size:12px}
+
+/* SIDEBAR COLLAPSE */
+.sidebar.collapsed{width:70px}
+.sidebar.collapsed .nav-link{font-size:0;padding:8px}
+.sidebar.collapsed h3{display:none}
+
+/* DARK MODE */
+body.dark{background:#0f172a;color:#e5e7eb}
+body.dark main .card{background:#1e293b;color:white}
+body.dark .card p{color:#cbd5e1}
+body.dark .nav-link:hover{background:#374151}

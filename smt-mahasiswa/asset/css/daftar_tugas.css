@@ -1,0 +1,221 @@
+:root {
+    --primary: #818cf8;
+    --success: #22c55e;
+    --warning: #fbbf24;
+    --danger: #ef4444;
+
+    --bg: #0f172a;        /* background utama */
+    --card: #020617;      /* card / table */
+    --text: #e5e7eb;      /* text utama */
+    --muted: #94a3b8;     /* text sekunder */
+}
+
+
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: var(--bg);
+    margin: 0;
+    padding: 40px;
+    color: var(--text);
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+.page-header {
+    margin-bottom: 20px;
+}
+
+.page-header p {
+    color: var(--muted);
+}
+
+/* BADGE */
+.badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge.all {
+    background: #e0e7ff;
+    color: var(--primary);
+}
+
+.badge.done {
+    background: #dcfce7;
+    color: var(--success);
+}
+
+.badge.undone {
+    background: #fef3c7;
+    color: var(--warning);
+}
+
+/* FILTER */
+.filter {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.filter a {
+    padding: 8px 18px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--primary);
+    background: #eef2ff;
+    transition: .2s;
+}
+
+.filter a:hover,
+.filter a.active {
+    background: var(--primary);
+    color: white;
+}
+
+/* TOP ACTIONS */
+.top-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#search {
+    padding: 10px 16px;
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    min-width: 260px;
+}
+
+#search:focus {
+    border-color: var(--primary);
+}
+
+/* TABLE */
+.table-card {
+    background: var(--card);
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.1);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 16px 20px;
+    text-align: left;
+}
+
+th {
+    background: #eef2ff;
+    color: var(--primary);
+    font-size: 14px;
+}
+
+tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:hover {
+    background: #f9fafb;
+}
+
+/* DEADLINE */
+.deadline {
+    font-weight: 600;
+}
+
+/* 🔥 DEADLINE TELAT */
+td.deadline.late {
+    color: var(--danger);
+    font-weight: 800;
+}
+
+td.deadline.late::after {
+    content: " ⛔ TELAT";
+    font-size: 12px;
+    margin-left: 6px;
+}
+
+body {
+    background: radial-gradient(circle at top, #020617, #0f172a);
+}
+
+/* Header */
+.page-header h1 {
+    color: #e5e7eb;
+}
+
+.page-header p {
+    color: var(--muted);
+}
+
+/* FILTER */
+.filter a {
+    background: rgba(129,140,248,.15);
+    color: var(--primary);
+}
+
+.filter a:hover,
+.filter a.active {
+    background: var(--primary);
+    color: #020617;
+}
+
+/* SEARCH */
+#search {
+    background: #020617;
+    color: var(--text);
+    border: 1px solid #1e293b;
+}
+
+#search::placeholder {
+    color: #64748b;
+}
+
+/* TABLE */
+.table-card {
+    background: var(--card);
+    box-shadow: 0 25px 60px rgba(0,0,0,.6);
+}
+
+th {
+    background: rgba(129,140,248,.15);
+    color: var(--primary);
+}
+
+td {
+    color: var(--text);
+}
+
+tbody tr {
+    border-bottom: 1px solid #1e293b;
+}
+
+tbody tr:hover {
+    background: rgba(129,140,248,.08);
+}
+
+/* DEADLINE */
+td.deadline {
+    color: #e5e7eb;
+}
+
+td.deadline.late {
+    color: var(--danger);
+}

@@ -1,0 +1,117 @@
+:root {
+    --bg: #0f172a;
+    --card: #020617;
+    --border: #1f2937;
+    --text: #e5e7eb;
+    --muted: #94a3b8;
+    --primary: #6366f1;
+    --danger: #ef4444;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Inter, Segoe UI, sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    padding: 30px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-add {
+    background: var(--primary);
+    padding: 8px 14px;
+    border-radius: 10px;
+    color: white;
+}
+
+.filter {
+    margin-bottom: 15px;
+}
+
+.filter input,
+.filter select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.filter button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: white;
+    border: none;
+}
+
+.reset {
+    margin-left: 10px;
+    color: var(--danger);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    background: #111827;
+    color: var(--primary);
+}
+
+tr:hover {
+    background: #1e293b;
+}
+
+.deadline.late {
+    color: var(--danger);
+    font-weight: 700;
+}
+
+.empty {
+    text-align: center;
+    color: var(--muted);
+}
+
+.danger {
+    color: var(--danger);
+}
+
+.info {
+    color: #38bdf8;
+}
+
+/* animation */
+.row-animate {
+    opacity: 0;
+    transform: translateY(10px);
+    animation: fadeUp .4s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

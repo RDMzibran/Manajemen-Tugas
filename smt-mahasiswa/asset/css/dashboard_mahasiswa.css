@@ -1,0 +1,159 @@
+/* ======================
+   ROOT & RESET
+====================== */
+
+:root {
+    --bg: #0f172a;
+    --card: #020617;
+    --border: #1e293b;
+    --text: #e5e7eb;
+    --muted: #94a3b8;
+    --primary: #6366f1;
+    --success: #22c55e;
+    --warning: #f97316;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* ======================
+   APP LAYOUT
+====================== */
+
+.app {
+    min-height: 100vh;
+    padding: 32px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.topbar h1 {
+    font-size: 28px;
+}
+
+.topbar span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logout {
+    color: #f87171;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ======================
+   DASHBOARD GRID
+====================== */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.dashboard a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ======================
+   CARD
+====================== */
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 28px;
+    text-align: center;
+    opacity: 1;
+    animation: fadeUp .6s ease;
+    transition: .3s;
+}
+
+.card h2 {
+    font-size: 42px;
+    margin-bottom: 8px;
+    color: var(--primary);
+}
+
+.card p {
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.card.done h2 {
+    color: var(--success);
+}
+
+.card.undone h2 {
+    color: var(--warning);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(0,0,0,.4);
+}
+
+/* ======================
+   QUICK LINKS
+====================== */
+
+.quick-links {
+    display: flex;
+    gap: 20px;
+}
+
+.quick-links a {
+    padding: 14px 22px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.quick-links a:hover {
+    background: var(--primary);
+}
+
+/* ======================
+   ANIMATIONS
+====================== */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}

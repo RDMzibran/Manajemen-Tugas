@@ -1,0 +1,144 @@
+:root {
+    --bg: #0f172a;
+    --card: #020617;
+    --border: #1e293b;
+    --text: #e5e7eb;
+    --muted: #94a3b8;
+    --primary: #6366f1;
+    --danger: #ef4444;
+    --success: #22c55e;
+}
+
+body {
+    background: radial-gradient(circle at top, #111827, #020617);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    padding: 40px;
+}
+
+/* =====================
+   PAGE HEADER
+===================== */
+
+.page-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 8px;
+}
+
+.page-title h1 {
+    font-size: 28px;
+}
+
+.page-subtitle {
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+/* =====================
+   TABLE CARD
+===================== */
+
+.table-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,.45);
+    animation: fadeUp .6s ease;
+}
+
+/* =====================
+   TABLE
+===================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #020617;
+}
+
+th {
+    padding: 16px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+}
+
+td {
+    padding: 16px;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+tbody tr {
+    transition: .25s;
+}
+
+tbody tr:hover {
+    background: #020617;
+    transform: scale(1.01);
+}
+
+/* =====================
+   DEADLINE BADGE
+===================== */
+
+.deadline {
+    font-weight: 600;
+}
+
+.deadline.urgent {
+    color: var(--danger);
+}
+
+.deadline.safe {
+    color: var(--success);
+}
+
+/* =====================
+   DOWNLOAD LINK
+===================== */
+
+.download {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+    position: relative;
+}
+
+.download::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: .3s;
+}
+
+.download:hover::after {
+    width: 100%;
+}
+
+/* =====================
+   ANIMATION
+===================== */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

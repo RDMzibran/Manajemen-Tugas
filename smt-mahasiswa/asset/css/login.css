@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: #e5e7eb;
+}
+
+/* LOGIN CARD */
+.login-box {
+    width: 360px;
+    padding: 42px 32px 26px;
+    border-radius: 18px;
+    background: rgba(2, 6, 23, 0.85);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(34, 211, 238, 0.35);
+    box-shadow:
+        0 0 40px rgba(34, 211, 238, 0.25),
+        inset 0 0 0 1px rgba(255,255,255,0.03);
+    text-align: center;
+}
+
+/* TITLE */
+.login-box h1 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 4px;
+}
+
+/* TAGLINE */
+.tagline {
+    display: block;
+    margin-top: 6px;
+    margin-bottom: 32px;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #334155;
+    padding: 13px 6px;
+    margin-bottom: 26px;
+    color: #e5e7eb;
+    font-size: 14px;
+    outline: none;
+    transition: .3s;
+}
+
+input::placeholder {
+    color: #64748b;
+}
+
+input:focus {
+    border-color: #22d3ee;
+    box-shadow: 0 6px 12px -8px #22d3ee;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #22d3ee, #6366f1);
+    border: none;
+    color: #020617;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 0 30px rgba(99,102,241,.6);
+}
+
+/* ERROR */
+.error {
+    margin-bottom: 18px;
+    font-size: 13px;
+    color: #f87171;
+}
+
+/* LINK */
+.link {
+    display: inline-block;
+    margin-top: 22px;
+    font-size: 13px;
+    color: #22d3ee;
+    text-decoration: none;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER INSIDE CARD */
+.card-footer {
+    margin-top: 30px;
+    font-size: 11px;
+    color: #64748b;
+    opacity: 0.75;
+    letter-spacing: 1px;
+}
